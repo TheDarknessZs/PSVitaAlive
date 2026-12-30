@@ -1,0 +1,20 @@
+{
+  "id": "thedarknesszs",
+  "n": "TheDarknessZs",
+  "av": "https://raw.githubusercontent.com/VegettoSan/PSVitaAlive/main/authors/icon/autoricon.png",
+  "b": "Developer",
+  "l": [
+    {
+      "t": "Repository",
+      "n": "Project repository",
+      "u": "https://github.com/TheDarknessZs/5omeday-Vita-3DS",
+      "rec": false
+    },
+    {
+      "t": "Repository",
+      "n": "GitHub",
+      "u": "https://github.com/TheDarknessZs",
+      "rec": true
+    }
+  ]
+}
